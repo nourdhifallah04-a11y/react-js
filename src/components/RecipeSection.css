@@ -1,0 +1,20 @@
+.recipe-section {
+  padding: 40px 20px;
+  background-color: #ffffff;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin: 0 0 40px 0;
+  color: #333;
+}
+
+.recipes-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}

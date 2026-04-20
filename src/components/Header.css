@@ -1,0 +1,18 @@
+.header {
+  background: linear-gradient(135deg, #1e5a96 0%, #2874c7 100%);
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.header-title {
+  margin: 0;
+  font-size: 48px;
+  font-weight: bold;
+}
+
+.header-subtitle {
+  margin: 10px 0 0 0;
+  font-size: 18px;
+  font-weight: 300;
+}
